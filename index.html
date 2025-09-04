@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trizon – IT Consulting & SAP Advisory</title>
+  <meta name="description" content="Trizon is an IT consulting company delivering SAP S/4HANA, AI, Generative AI, Agentic AI, and digital transformation services for measurable business impact." />
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    :root{
+      --brand:#0d6efd; /* Bootstrap primary */
+      --accent:#6610f2;
+      --highlight:#f39c12;
+      --secondary-accent:#e83e8c;
+      --ink:#0b1220;
+    }
+    body{ color:var(--ink); background:linear-gradient(180deg,#fdfbfb,#ebedee); }
+    .navbar{
+      background:linear-gradient(90deg,var(--brand),var(--accent));
+    }
+    .navbar-brand, .nav-link, .navbar .btn{
+      color:#fff !important;
+    }
+    .navbar .btn{
+      background-color:var(--highlight); border:none;
+    }
+    .navbar .btn:hover{ background-color:darkorange; }
+    .hero{
+      background:linear-gradient(135deg,var(--brand) 0%, var(--accent) 50%, var(--secondary-accent) 100%);
+      color:#fff;
+    }
+    .hero h1 span{ color:var(--highlight); }
+    .card{ border:none; box-shadow:0 4px 12px rgba(0,0,0,.08); transition:transform .2s; }
+    .card:hover{ transform:translateY(-5px); }
+    .icon-bubble{
+      width:3rem;height:3rem;display:inline-grid;place-items:center;border-radius:50%;
+      background:linear-gradient(135deg,var(--highlight),var(--secondary-accent)); color:#fff;
+    }
+    .section-title{ font-weight:800; letter-spacing:.2px; color:var(--accent); }
+    .stats .display-6{ font-weight:800; color:var(--highlight); }
+    .cta{
+      background:linear-gradient(135deg, rgba(13,110,253,.1), rgba(102,16,242,.1), rgba(243,156,18,.1));
+      border:2px dashed var(--accent);
+    }
+    footer{
+      background:linear-gradient(90deg,var(--accent),var(--secondary-accent));
+      color:#fff;
+    }
+    footer a{ color:#fff; text-decoration:none }
+    footer a:hover{ text-decoration:underline; }
+  </style>
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid py-2">
+      <a class="navbar-brand fw-bold" href="#"><b class="fst-italic">Trizon</b> </a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Digital Marketing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#expertise">AI and Automation</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Digital Transformation</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">SAP Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Managed Business Services</a></li>        
+          <li class="nav-item"><a class="btn ms-lg-2" href="#contact">Talk to Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero py-5 py-lg-6">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="badge bg-light text-dark mb-3"><i class="bi bi-stars me-1"></i> Where Digital Transformation Meets Real Business Impact</span>
+          <h1 class="display-5 mb-3">Empowering Businesses with <span>SAP, AI</span> & Strategic Guidance</h1>
+          <p class="lead mb-4">Trizon is an IT consulting company dedicated to empowering businesses through innovative technology solutions and strategic guidance. Our expertise spans across SAP S/4HANA, AI, Generative AI, Agentic AI, and other cutting-edge technologies that help organizations thrive in today’s fast-paced digital landscape.</p>
+          <div class="d-flex gap-2">
+            <a href="#services" class="btn btn-warning btn-lg"><i class="bi bi-rocket-takeoff me-1"></i> Explore Services</a>
+            <a href="#contact" class="btn btn-light btn-lg text-dark"><i class="bi bi-telephone me-1"></i> Call us today </a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="p-4 p-lg-5 bg-white rounded-4 shadow-sm border text-dark">
+            <h5 class="fw-bold mb-3">What We Do</h5>
+            <ul class="list-unstyled mb-0 check">
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> SAP S/4HANA consulting, implementation & migration</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> AI, Generative AI & Agentic AI solutions</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Digital marketing & automation</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Program / project management</li>
+              <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> Application Managed Services (AMS)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Services -->
+  <section id="services" class="py-5">
+    <div class="container" data-aos="fade-up">
+      <h2 class="section-title h1 mb-4 text-center">Our Services </h2>
+      <p class="text-center mb-5">We are proud to be a trusted partner to our global customers, delivering solutions that drive measurable results.</p>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <div class="icon-bubble mx-auto mb-3"><i class="bi bi-bullseye"></i></div>
+            <h6 class="fw-bold text-primary">Digital Marketing</h6>
+            <p class="small">Growth-focused strategies and campaigns across channels.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <div class="icon-bubble mx-auto mb-3"><i class="bi bi-robot"></i></div>
+            <h6 class="fw-bold text-primary">AI & Automation Assessments</h6>
+            <p class="small">Identify high-ROI automation opportunities.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <div class="icon-bubble mx-auto mb-3"><i class="bi bi-layers"></i></div>
+            <h6 class="fw-bold text-primary">Digital Transformation</h6>
+            <p class="small">End-to-end roadmap, execution, and change.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <div class="icon-bubble mx-auto mb-3"><i class="bi bi-layers"></i></div>
+            <h6 class="fw-bold text-primary">SAP Advisory Services</h6>
+            <p class="small">End-to-end roadmap, execution, and change.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <div class="icon-bubble mx-auto mb-3"><i class="bi bi-bullseye"></i></div>
+            <h6 class="fw-bold text-primary">Application Managed Services (AMS)</h6>
+            <p class="small">Growth-focused strategies and campaigns across channels.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 text-center p-3">
+            <div class="icon-bubble mx-auto mb-3"><i class="bi bi-robot"></i></div>
+            <h6 class="fw-bold text-primary">Project & Program Management</h6>
+            <p class="small">Identify high-ROI automation opportunities.</p>
+          </div>
+        </div>        
+      </div>
+    </div>
+  </section>
+  <!-- OUR APPROACH -->
+  <section id="approach" class="py-5" style="background:linear-gradient(135deg, rgba(13,110,253,.08), rgba(102,16,242,.08), rgba(243,156,18,.08));">
+    <div class="container">
+      <div class="row justify-content-center text-justify">
+        <div class="col-lg-6" data-aos="fade-right">
+          <h5 class="section-title h2 mb-2 text-center">Our Approach</h5>
+          <div class="card shadow-sm border-0 p-4">
+            <div class="card-body">
+              <p class="lead">
+                Our approach blends <b>industry best practices</b> with a deep understanding of <b>emerging trends</b>, 
+                ensuring that our clients remain <b>competitive, resilient, and agile </b> in their markets.
+              </p>
+              <p>
+                At <b>Cosmic Information System</b>, we take pride in our client-centric philosophy, 
+                transparent communication, and commitment to delivering exceptional outcomes.
+              </p>
+              <p >
+                We inspire enterprise innovation through 
+                <b>Advisory, Implementation, Test Automation, Change Management,</b> 
+                and <b>Managed Services</b>—all designed to maximize efficiency and 
+                deliver a higher Return on Investment (ROI).
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6" data-aos="fade-left">
+          <h5 class="section-title h2 mb-2 text-center text-justify">Roadmaps to Measurable ROI</h5>
+          <div class="card shadow-sm border-0 p-3">
+            <div class="card-body">
+            <p class="lead">Beyond ERP, we provide <b>digital transformation roadmaps, readiness assessments, governance frameworks, and digital marketing strategies</b> that keep our clients competitive, agile, and future-ready. </p><p>Whether you’re looking to optimize processes, modernize technology, or accelerate growth, our solutions are designed to deliver measurable ROI and long-term success.</p>
+            <p>Our consultants bring more than technical knowledge — they bring <b>thought leadership, global experience, and a client-first mindset. We pride ourselves on transparent communication, proven methodologies, and delivering projects on time and within budget.</b></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- EXPERTISE / USP -->
+  <section id="expertise" class="py-5 bg-light">
+    <div class="container" data-aos="zoom-out">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <h2 class="section-title h1 mb-3">Deep SAP & AI Expertise</h2>
+          <p>At Trizone we empower businesses of every size — from small startups to global enterprises — to thrive in today’s fast-moving digital world. With <b>25+ years of SAP and IT consulting expertise</b>, leadership experience at Big 4 consulting firms (IBM, Accenture, Capgemini), and a proven track record serving <b>50+ global clients</b>, we are your trusted partner for transformation.</p>
+          <p class="mb-0">We specialize in Digital Marketing, Digital Transformation, SAP Advisory, AI & AI automation, SAP S/4HANA consulting, implementation, migration, and project management, helping customers unlock the full value of ERP in both public and private cloud environments. Our team also leverages SAP BTP, AI, Generative AI, and Agentic AI to deliver smarter automation, predictive insights, and innovation at scale.</p>
+        </div>
+        <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="200">
+          <div class="row g-3">
+            <div class="col-6">
+              <div class="card text-center p-3 h-100">
+                <div class="icon-bubble mx-auto mb-2"><i class="bi bi-cloud-check"></i></div>
+                <h6 class="fw-bold mb-1 text-primary">S/4HANA Public/Private Cloud</h6>
+                <p class="small mb-0">Greenfield, brownfield, selective data transition.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="card text-center p-3 h-100">
+                <div class="icon-bubble mx-auto mb-2"><i class="bi bi-boxes"></i></div>
+                <h6 class="fw-bold mb-1 text-primary">SAP BTP & Integration</h6>
+                <p class="small mb-0">Extensions, APIs, event-driven architectures.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="card text-center p-3 h-100">
+                <div class="icon-bubble mx-auto mb-2"><i class="bi bi-robot"></i></div>
+                <h6 class="fw-bold mb-1 text-primary">AI & Agentic AI</h6>
+                <p class="small mb-0">Automation, copilots, predictive insights.</p>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="card text-center p-3 h-100">
+                <div class="icon-bubble mx-auto mb-2"><i class="bi bi-clipboard2-check"></i></div>
+                <h6 class="fw-bold mb-1 text-primary">PMO & Governance</h6>
+                <p class="small mb-0">Delivery excellence with proven methods.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- STATS -->
+  <section class="stats py-5 bg-white">
+    <div class="container text-center"  data-aos="fade-up">
+      <div class="row g-4">
+        <div class="col-6 col-lg-3">
+          <div class="display-6">25+</div>
+          <div>Years in SAP & IT</div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="display-6">50+</div>
+          <div>Global Clients</div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="display-6">3</div>
+          <div>Big 4 Leadership</div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="display-6">100%</div>
+          <div>Client-First Mindset</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-5" data-aos="flip-up" data-aos-delay="200">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col">
+          <div class="p-4 rounded-4 cta text-dark">
+            <div class="col-12">
+               <!-- <h2 class="section-title h1 mb-3">Let’s Talk</h2>            -->
+             
+              <div class="alert alert-primary mb-0" role="alert">
+              <div class="d-flex align-items-start gap-3">
+                <i class="bi bi-lightbulb fs-4"></i>
+                <div>
+                  <div class="fw-bold">Don’t just adapt to change — lead it.</div>
+                  <div>Partner with Trizone, and let’s transform your business together. <span class="d-block mt-1">📞 Call us today and start writing your success story.</span>
+                   <button type="submit" class="btn btn-warning btn-lg"><i class="bi bi-telephone me-1"></i>  Book 30 minute discovery call</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-4">
+    <div class="container text-center">
+      <div>© <span id="y"></span> Trizon Consulting. All rights reserved.</div>
+    </div>
+  </footer>
+  <!-- AOS Library -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,   // animation speed
+      once: true        // animation happens only once
+    });
+  </script>
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
